@@ -2,20 +2,32 @@
 using namespace std;
 
 GradeBook::GradeBook() {
-    // IMPLEMENT LATER
+    // Initialize the grades vector
+    grades = vector<pair<string, double>>();
 }
 void GradeBook::addGrade(const string& assignment, double score) {
-    // IMPLEMENT LATER
+    // Add the assignment and score as a pair to the grades vector
+    grades.push_back(make_pair(assignment, score));
 }
 double GradeBook::getAverage() const {
-    // IMPLEMENT LATER
-    return 0.0;
+    // Calculate and return the average of all scores
+    if (grades.empty()) return 0.0;
+    double sum = 0.0;
+    for (const auto& p : grades) {
+        sum += p.second;
+    }
+    return sum / grades.size();
 }
 double GradeBook::getHighest() const {
-    // IMPLEMENT LATER
-    return 0.0;
+    // Find and return the highest score
+    if (grades.empty()) return 0.0;
+    double max = grades[0].second;
+    for (const auto& p : grades) {
+        if (p.second > max) max = p.second;
+    }
+    return max;
 }
 int GradeBook::numGrades() const {
-    // IMPLEMENT LATER
-    return 0;
+    // Return the number of grades
+    return grades.size();
 }

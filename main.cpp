@@ -6,6 +6,8 @@ int main() {
 
     GradeBook gradeBook;
     gradeBook.addGrade("Homework 1", 85.0);
+    gradeBook.addGrade("Homework 2", 90.0);
+    gradeBook.addGrade("Midterm", 78.0);
 
     cout << "Average: " << gradeBook.getAverage() << endl;
     cout << "Highest: " << gradeBook.getHighest() << endl;

@@ -1,5 +1,7 @@
 #pragma once
 #include <string>
+#include <vector>
+#include <utility>
 using namespace std;
  
 class GradeBook {
@@ -10,10 +12,5 @@ public:
     double getHighest() const;
     int numGrades() const;
 private:
-    // You decide what goes here.
-    const string assignment;
-    double score;
-    double average;
-    double highest;
-
+    vector<pair<string, double>> grades;
 };
