@@ -15,6 +15,5 @@ private:
     double score;
     double average;
     double highest;
-    int numGrades;
 
 };
